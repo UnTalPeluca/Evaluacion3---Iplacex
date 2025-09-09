@@ -1,0 +1,11 @@
+Crear entorno virtual
+python -m venv venv
+
+Activar el entorno
+.\venv\Scripts\activate
+
+Instalar las dependencias
+pip install -r requirements.txt
+
+Correr el script
+python main.py

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Ejercicio 1{% endblock %}
+
+{% block content %}
+<form method="POST" class="ejercicio1">
+  <h2>Formulario de Notas</h2>
+  <label>
+    Nota 1: <input type="number" name="nota1" min="10" max="70" value="{{ nota1 }}">
+  </label>
+  <label>
+    Nota 2: <input type="number" name="nota2" min="10" max="70" value="{{ nota2 }}">
+  </label>
+  <label>
+    Nota 3: <input type="number" name="nota3" min="10" max="70" value="{{ nota3 }}">
+  </label>
+  <label>
+    Asistencia (%): <input type="number" name="asistencia" min="0" max="100" value="{{ asistencia }}">
+  </label>
+  <button type="submit" class="primary-btn">Enviar</button>
+  {% if promedio is not none %}
+  <p>{{ promedio | round(2) }}</p>
+  <p class="resultado">{{ resultado }}</p>
+  {% elif resultado %}
+  <p class="resultado">{{ resultado }}</p>
+  {% endif %}
+</form>
+
+
+{% endblock %}

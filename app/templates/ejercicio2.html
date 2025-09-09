@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Ejercicio 2{% endblock %}
+
+{% block content %}
+<form method="POST" class="ejercicio2">
+  <label>
+    Nombre 1: <input type="text" name="nombre1" value="{{ nombre1 }}" required>
+  </label>
+  <label>
+    Nombre 2: <input type="text" name="nombre2" value="{{ nombre2 }}" required>
+  </label>
+  <label>
+    Nombre 3: <input type="text" name="nombre3" value="{{ nombre3 }}" required>
+  </label>
+  <button type="submit" class="primary-btn">Enviar</button>
+  {% if nombre and cantidad %}
+  <p>El nombre con mayor cantidad de caracteres es: {{ nombre }}.</p>
+  <p>El nombre tiene: {{ cantidad }} caracteres.</p>
+  {% endif %}
+</form>
+
+
+{% endblock %}
